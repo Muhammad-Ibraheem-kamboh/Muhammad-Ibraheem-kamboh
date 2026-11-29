@@ -27,7 +27,7 @@
 - 🎓 **Education**: BS Mathematics student at **IBA Karachi** | Akhuwat College Kasur Alum (Full Merit Scholar).
 - 🌱 **Leadership**: **Founder & Operations Lead** of **[TechForAll](https://tech-for-all-mauve.vercel.app/)** — expanding tuition-free digital skills and shared community compute across Pakistan.
 - 🧠 **Mindset**: Deeply curious problem solver bridging rigorous mathematics, AI agent architecture, and performant systems engineering.
-- ⚡ **Philosophy**: *"I don't want to just learn how things work. I want to understand deeply, build meaningful things, and continuously improve myself."*
+- ⚡ *"I don't want to just learn how things work. I want to understand deeply, build meaningful things, and continuously improve myself."*
 - 🎯 **Current Focus**: High-performance local AI inference, native Android architecture (Jetpack Compose & on-device ML), and zero-dependency system suites.
 
 ---
