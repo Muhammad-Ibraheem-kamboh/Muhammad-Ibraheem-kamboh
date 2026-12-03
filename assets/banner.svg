@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Ibrahim — Mathematics and AI Systems</title>
+  <desc id="desc">A portrait-free scientific computing banner with mathematical plots, a wireframe surface, and a dark blue grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#101b2c"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#075985" stop-opacity=".32"/><stop offset="1" stop-color="#075985" stop-opacity="0"/></radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38bdf8"/><stop offset=".52" stop-color="#34d399"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".10" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+  </defs>
+  <rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+  <ellipse cx="920" cy="155" rx="410" ry="220" fill="url(#glow)" filter="url(#soft)"/>
+  <rect width="1280" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M0 278H1280" stroke="#38bdf8" stroke-opacity=".20"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <rect x="58" y="42" width="284" height="28" rx="14" fill="#0c2235" stroke="#155e75"/>
+    <circle cx="76" cy="56" r="4" fill="#34d399"/>
+    <text x="90" y="61" fill="#7dd3fc" font-size="12" letter-spacing="1.1">MATHEMATICS  /  COMPUTING</text>
+    <text x="58" y="126" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="43" font-weight="700">Muhammad Ibrahim</text>
+    <text x="60" y="158" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="18">(Abdaal)  ·  Mathematician &amp; AI Systems Builder</text>
+    <text x="60" y="204" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">Applied mathematics, thoughtful software, and practical AI.</text>
+    <g font-size="11" fill="#dbeafe">
+      <rect x="60" y="229" width="124" height="25" rx="6" fill="#10263a" stroke="#24445d"/><text x="74" y="246">NUMERICAL THINKING</text>
+      <rect x="194" y="229" width="111" height="25" rx="6" fill="#10263a" stroke="#24445d"/><text x="209" y="246">COMPUTER VISION</text>
+      <rect x="315" y="229" width="95" height="25" rx="6" fill="#10263a" stroke="#24445d"/><text x="330" y="246">AI SYSTEMS</text>
+    </g>
+    <g transform="translate(775 35)">
+      <rect width="448" height="238" rx="12" fill="#07111f" fill-opacity=".72" stroke="#334155"/>
+      <text x="18" y="25" fill="#94a3b8" font-size="10">SCIENTIFIC COMPUTING  ·  MODEL / 01</text>
+      <path d="M40 190H414M48 45V198" fill="none" stroke="#64748b" stroke-opacity=".65"/>
+      <g stroke="#64748b" stroke-opacity=".18"><path d="M48 80H414M48 115H414M48 150H414M120 45V190M192 45V190M264 45V190M336 45V190"/></g>
+      <path d="M52 157 C83 152 94 102 126 108 S168 167 201 143 S248 68 282 82 S325 155 359 127 S392 82 410 91" fill="none" stroke="#38bdf8" stroke-width="3"/>
+      <path d="M52 169 C88 163 107 141 136 146 S183 166 211 151 S258 118 290 127 S345 153 374 136 S397 119 410 122" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 5"/>
+      <g fill="#f8fafc" font-size="10"><text x="58" y="216">x</text><text x="24" y="53">f(x)</text><text x="305" y="53" fill="#7dd3fc">— signal</text><text x="365" y="53" fill="#6ee7b7">- - model</text></g>
+    </g>
+  </g>
+  <g transform="translate(930 82)" fill="none" stroke="url(#surface)" stroke-opacity=".72" stroke-width="1.3">
+    <path d="M0 132 76 101 151 123 225 89M0 109 76 78 151 100 225 66M0 86 76 55 151 77 225 43M0 63 76 32 151 54 225 20"/>
+    <path d="M0 63V132M38 47V116M76 32V101M113 43V112M151 54V123M188 37V106M225 20V89"/>
+  </g>
+  <text x="1188" y="297" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1">IBA KARACHI  ·  PAKISTAN</text>
+</svg>
