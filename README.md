@@ -91,9 +91,7 @@
 <td width="50%">
  <h3 align="center">✍️ Clean Urdu Nastaleeq</h3>
  <p align="center">
-        <a href="https://github.com/Muhammad-Ibraheem-kamboh/clean-urdu-nastaleeq">
-          <img src="https://img.shields.io/badge/Browser-Extension-563D7C?style=for-the-badge&logo=googlechrome" alt="Extension"/>
-        </a>
+@@ -91,29 +119,39 @@
    </a>
  </p>
  <p>Browser typography engine for zero-layout-shift Nastaleeq Urdu rendering with custom font pairings (Inter, Lexend, Merriweather) across dynamic web surfaces.</p>
@@ -138,7 +136,7 @@
  </p>
       <p>Comprehensive Academic Management System featuring automated scheduling, attendance tracking, student warning triggers, result analytics, and house system integration.</p>
       <p><strong>Stack:</strong> TypeScript • React • Tailwind CSS • CI Pipelines</p>
-      <p>Founder-led social impact initiative expanding tuition-free digital skills, mentorship, and shared community compute access across Pakistan.</p>
+      <p>Founder-led social impact initiative expanding tuition-free digital skills, mentorship, and shared community compute access for underserved students across Pakistan.</p>
       <p><strong>Focus:</strong> Program Operations • Student Logistics • Community Compute</p>
 </td>
 </tr>
