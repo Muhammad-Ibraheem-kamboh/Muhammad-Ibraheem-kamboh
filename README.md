@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://ibrahim-abdaal-portfolio.vercel.app">
+<a href="https://abdaal.me">
   <img src="assets/banner.svg" alt="Muhammad Ibrahim (Abdaal) — Mathematician & AI Systems Builder" width="100%" />
 </a>
 
 <br /><br />
 
-<a href="https://ibrahim-abdaal-portfolio.vercel.app">
+<a href="https://abdaal.me">
   <img src="assets/abdaal-icon.svg" alt="Abdaal Monogram" width="44" height="44" />
 </a>
 
@@ -15,8 +15,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0052FF&center=true&vCenter=true&width=600&lines=BS+Mathematics+%40+IBA+Karachi;Building+AI+Systems+%26+Applied+Software;Native+Android+%26+Systems+Optimization;Crafting+Local-First+Engineering)](https://git.io/typing-svg)
 
 <p align="center">
-  <a href="https://ibrahim-abdaal-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-ibrahim--abdaal--portfolio.vercel.app-11120F?style=for-the-badge&logo=vercel&logoColor=C8F169" alt="Live Portfolio"/>
+  <a href="https://abdaal.me">
+    <img src="https://img.shields.io/badge/Portfolio-abdaal.me-11120F?style=for-the-badge&logo=vercel&logoColor=C8F169" alt="Live Portfolio"/>
   </a>
   <a href="https://tech-for-all-mauve.vercel.app/">
     <img src="https://img.shields.io/badge/TechForAll-Founder-16A34A?style=for-the-badge" alt="TechForAll Founder"/>
@@ -37,7 +37,7 @@
 ### 🚀 About Me
 
 - 🎓 **Education**: BS Mathematics student at **IBA Karachi** | Akhuwat College Kasur Alum (Full Merit Scholar).
-- 🌐 **Live Portfolio**: **[ibrahim-abdaal-portfolio.vercel.app](https://ibrahim-abdaal-portfolio.vercel.app)** — interactive case studies, architecture diagrams & contact portal.
+- 🌐 **Live Portfolio**: **[abdaal.me](https://abdaal.me)** — interactive case studies, architecture diagrams & contact portal.
 - 🌱 **Leadership**: **Founder** of **[TechForAll](https://tech-for-all-mauve.vercel.app/)** — expanding tuition-free digital skills and shared community compute across Pakistan.
 - 🧠 **Mindset**: Deeply curious problem solver bridging rigorous mathematics, AI agent architecture, and performant systems engineering.
 - ⚡ *"I don't want to just learn how things work. I want to understand deeply, build meaningful things, and continuously improve myself."*
@@ -64,6 +64,19 @@
 
 <table>
   <tr>
+    <td width="50%">
+      <h3 align="center">📐 StudyBuddy (Android)</h3>
+      <p align="center">
+        <a href="https://github.com/Muhammad-Ibraheem-kamboh/studybuddy-download/releases/latest">
+          <img src="https://img.shields.io/badge/Release-v1.0.1_APK-3DDC84?style=for-the-badge&logo=android" alt="StudyBuddy APK"/>
+        </a>
+        <a href="https://abdaal.me/work/studybuddy">
+          <img src="https://img.shields.io/badge/Case_Study-abdaal.me-11120F?style=for-the-badge" alt="Case Study"/>
+        </a>
+      </p>
+      <p>Floating Math & Discrete Math Android companion powered by on-device ML Kit OCR, Firebase AI Logic + App Check, and a rate-limited Cloud Functions backup proxy (private source, public signed APK).</p>
+      <p><strong>Stack:</strong> Kotlin • Jetpack Compose • ML Kit OCR • Firebase App Check • Cloud Functions</p>
+    </td>
     <td width="50%">
       <h3 align="center">📬 Khabar (خبر)</h3>
       <p align="center">
@@ -169,5 +182,5 @@
 
 <div align="center">
   <p><em>"Mathematics is the language with which we construct the digital world."</em></p>
-  <p>🌐 <a href="https://ibrahim-abdaal-portfolio.vercel.app"><strong>ibrahim-abdaal-portfolio.vercel.app</strong></a></p>
+  <p>🌐 <a href="https://abdaal.me"><strong>abdaal.me</strong></a></p>
 </div>
