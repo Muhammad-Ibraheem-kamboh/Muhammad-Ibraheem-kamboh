@@ -65,19 +65,6 @@
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">📐 StudyBuddy (Android)</h3>
-      <p align="center">
-        <a href="https://github.com/Muhammad-Ibraheem-kamboh/studybuddy-download/releases/latest">
-          <img src="https://img.shields.io/badge/Release-v1.0.1_APK-3DDC84?style=for-the-badge&logo=android" alt="StudyBuddy APK"/>
-        </a>
-        <a href="https://abdaal.me/work/studybuddy">
-          <img src="https://img.shields.io/badge/Case_Study-abdaal.me-11120F?style=for-the-badge" alt="Case Study"/>
-        </a>
-      </p>
-      <p>Floating Math & Discrete Math Android companion powered by on-device ML Kit OCR, Firebase AI Logic + App Check, and a rate-limited Cloud Functions backup proxy (private source, public signed APK).</p>
-      <p><strong>Stack:</strong> Kotlin • Jetpack Compose • ML Kit OCR • Firebase App Check • Cloud Functions</p>
-    </td>
-    <td width="50%">
       <h3 align="center">📬 Khabar (خبر)</h3>
       <p align="center">
         <a href="https://github.com/Muhammad-Ibraheem-kamboh/khabar">
@@ -165,6 +152,34 @@
       </p>
       <p>Founder-led social impact initiative expanding tuition-free digital skills, mentorship, and shared community compute access for underserved students across Pakistan.</p>
       <p><strong>Focus:</strong> Program Operations • Student Logistics • Community Compute</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3 align="center">📐 StudyBuddy (Android)</h3>
+      <p align="center">
+        <a href="https://github.com/Muhammad-Ibraheem-kamboh/studybuddy-download/releases/latest">
+          <img src="https://img.shields.io/badge/Release-v1.0.1_APK-3DDC84?style=for-the-badge&logo=android" alt="StudyBuddy APK"/>
+        </a>
+        <a href="https://abdaal.me/work/studybuddy">
+          <img src="https://img.shields.io/badge/Case_Study-abdaal.me-11120F?style=for-the-badge" alt="Case Study"/>
+        </a>
+      </p>
+      <p>Floating Math &amp; Discrete Math Android companion powered by on-device ML Kit OCR, Firebase AI Logic + App Check, and a rate-limited Cloud Functions backup proxy (private source, public signed APK).</p>
+      <p><strong>Stack:</strong> Kotlin • Jetpack Compose • ML Kit OCR • Firebase App Check • Cloud Functions</p>
+    </td>
+    <td width="50%">
+      <h3 align="center">🌐 Personal Portfolio (abdaal.me)</h3>
+      <p align="center">
+        <a href="https://github.com/Muhammad-Ibraheem-kamboh/ibrahim-abdaal-portfolio">
+          <img src="https://img.shields.io/badge/Source-Public_Repo-0052FF?style=for-the-badge&logo=github" alt="Portfolio Source"/>
+        </a>
+        <a href="https://abdaal.me">
+          <img src="https://img.shields.io/badge/Live-abdaal.me-C8F169?style=for-the-badge&logo=vercel&logoColor=11120F" alt="Live Site"/>
+        </a>
+      </p>
+      <p>Official portfolio &amp; engineering catalog featuring interactive 3D visuals, dual dark/light architecture, Schema.org SEO, hardened REST APIs, and Resend contact delivery.</p>
+      <p><strong>Stack:</strong> Next.js 16 • React 19 • TypeScript • Tailwind v4 • Zod v4</p>
     </td>
   </tr>
 </table>
